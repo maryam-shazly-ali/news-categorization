@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# large transformer weights (host them on the Hugging Face Hub instead)
+model/artifacts/distilbert_agnews/
+*.safetensors
+*.bin
